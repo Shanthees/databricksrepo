@@ -1,0 +1,17 @@
+# Testing Dependencies for GEHC_REPO
+# Install with: pip install -r requirements-test.txt
+
+# Core testing framework
+pytest>=7.4.0
+
+# HTML test reports
+pytest-html>=3.2.0
+
+# Code coverage reports
+pytest-cov>=4.1.0
+
+# Mocking utilities (already in standard library, but explicit version)
+# unittest.mock is built-in for Python 3.3+
+
+# PySpark (if not already available in Databricks environment)
+# pyspark>=3.4.0  # Uncomment if running tests outside Databricks
